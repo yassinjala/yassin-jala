@@ -188,5 +188,21 @@
   },
   "image_note": "",
   "rights_note": "لا يعني ظهور الصورة في المقال أن إعادة نشرها مسموحة. تحقق من الترخيص أو الإذن قبل النشر.",
-  "verification_note": "أعيدت صياغة المقال اعتمادًا على النص المستخرج فقط؛ لم يتم التحقق من الوقائع بشكل مستقل. المراجعة الآلية في article_review قد تخطئ، فراجع النص قبل النشر."
+  "verification_note": "أعيدت صياغة المقال اعتمادًا على النص المستخرج فقط؛ لم يتم التحقق من الوقائع بشكل مستقل. المراجعة الآلية في article_review قد تخطئ، فراجع النص قبل النشر.",
+  "blogger": {
+    "via": "make",
+    "post_id": "6404116139545882618",
+    "url": "https://www.almosaitiron.com/2026/11/blog-post_30.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص إنسانية وواقعية"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@2755d002620ee71cd39b8f7163c07bb8e6e155a4/output/0ab575673aee/thumbnail.jpg",
+      "article_middle.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@2755d002620ee71cd39b8f7163c07bb8e6e155a4/output/0ab575673aee/article_middle.jpg"
+    },
+    "commit": "2755d002620ee71cd39b8f7163c07bb8e6e155a4",
+    "published_at_utc": "2026-11-30T21:14:55.239268+00:00"
+  }
 }
