@@ -173,5 +173,21 @@
   },
   "image_note": "",
   "rights_note": "لا يعني ظهور الصورة في المقال أن إعادة نشرها مسموحة. تحقق من الترخيص أو الإذن قبل النشر.",
-  "verification_note": "أعيدت صياغة المقال اعتمادًا على النص المستخرج فقط؛ لم يتم التحقق من الوقائع بشكل مستقل. المراجعة الآلية في article_review قد تخطئ، فراجع النص قبل النشر."
+  "verification_note": "أعيدت صياغة المقال اعتمادًا على النص المستخرج فقط؛ لم يتم التحقق من الوقائع بشكل مستقل. المراجعة الآلية في article_review قد تخطئ، فراجع النص قبل النشر.",
+  "blogger": {
+    "via": "make",
+    "post_id": "7280373144679675427",
+    "url": "https://www.almosaitiron.com/2026/12/blog-post_772.html",
+    "status": "LIVE",
+    "labels": [
+      "معجزات ونجاة"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://raw.githubusercontent.com/yassinjala/yassin-jala/e008a8788d413d7498600fb337573730aae6217a/output/38bfe3910c50/thumbnail.jpg",
+      "article_middle.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@e008a8788d413d7498600fb337573730aae6217a/output/38bfe3910c50/article_middle.jpg"
+    },
+    "commit": "e008a8788d413d7498600fb337573730aae6217a",
+    "published_at_utc": "2026-12-03T19:55:00.717811+00:00"
+  }
 }
