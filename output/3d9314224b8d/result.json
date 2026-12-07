@@ -188,5 +188,21 @@
   },
   "image_note": "",
   "rights_note": "لا يعني ظهور الصورة في المقال أن إعادة نشرها مسموحة. تحقق من الترخيص أو الإذن قبل النشر.",
-  "verification_note": "أعيدت صياغة المقال اعتمادًا على النص المستخرج فقط؛ لم يتم التحقق من الوقائع بشكل مستقل. المراجعة الآلية في article_review قد تخطئ، فراجع النص قبل النشر."
+  "verification_note": "أعيدت صياغة المقال اعتمادًا على النص المستخرج فقط؛ لم يتم التحقق من الوقائع بشكل مستقل. المراجعة الآلية في article_review قد تخطئ، فراجع النص قبل النشر.",
+  "blogger": {
+    "via": "make",
+    "post_id": "6953603212162516060",
+    "url": "https://www.almosaitiron.com/2026/12/blog-post_234.html",
+    "status": "LIVE",
+    "labels": [
+      "تريند"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@9689502b2ef781dc2e0ce765b8ad58e00cd1c6de/output/3d9314224b8d/thumbnail.jpg",
+      "article_middle.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@9689502b2ef781dc2e0ce765b8ad58e00cd1c6de/output/3d9314224b8d/article_middle.jpg"
+    },
+    "commit": "9689502b2ef781dc2e0ce765b8ad58e00cd1c6de",
+    "published_at_utc": "2026-12-07T03:14:36.431065+00:00"
+  }
 }
