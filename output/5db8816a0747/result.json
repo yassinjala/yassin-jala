@@ -144,5 +144,21 @@
       "shown": 6
     },
     "youtube_url": "https://www.youtube.com/watch?v=yEUno8-dX6A"
+  },
+  "blogger": {
+    "via": "make",
+    "post_id": "351440230428290558",
+    "url": "https://www.almosaitiron.com/2026/12/blog-post_229.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص",
+      "القصص الاجتماعية الواقعية والدراما"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@2e9274c851de906767c3c006088de3637c342730/output/5db8816a0747/thumbnail.jpg"
+    },
+    "commit": "2e9274c851de906767c3c006088de3637c342730",
+    "published_at_utc": "2026-12-07T08:01:29.411610+00:00"
   }
 }
