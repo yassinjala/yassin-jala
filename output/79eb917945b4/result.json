@@ -146,5 +146,21 @@
       "shown": 6
     },
     "youtube_url": "https://www.youtube.com/watch?v=zt6kGTD6x1M"
+  },
+  "blogger": {
+    "via": "make",
+    "post_id": "7040449787965907523",
+    "url": "https://www.almosaitiron.com/2026/12/blog-post_07.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص",
+      "قصص الجرائم والتحقيقات البوليسية"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@5abdb3cba3b6f630f5d7a28844f1e64c995d5d7d/output/79eb917945b4/thumbnail.jpg"
+    },
+    "commit": "5abdb3cba3b6f630f5d7a28844f1e64c995d5d7d",
+    "published_at_utc": "2026-12-07T03:06:18.517196+00:00"
   }
 }
