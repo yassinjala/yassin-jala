@@ -145,5 +145,21 @@
       "shown": 6
     },
     "youtube_url": "https://www.youtube.com/watch?v=cuUXpTD4rxI"
+  },
+  "blogger": {
+    "via": "make",
+    "post_id": "8635698940435975503",
+    "url": "https://www.almosaitiron.com/2026/12/1102.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص",
+      "قصص الذكاء والمكر والخدع"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@1a4511b0b09e2bf5f938833df96985a00cc3e3ae/output/feaca8ee80f5/thumbnail.jpg"
+    },
+    "commit": "1a4511b0b09e2bf5f938833df96985a00cc3e3ae",
+    "published_at_utc": "2026-12-07T18:57:55.761987+00:00"
   }
 }
