@@ -143,5 +143,21 @@
       "shown": 6
     },
     "youtube_url": "https://www.youtube.com/watch?v=Xn42p2NyrzQ"
+  },
+  "blogger": {
+    "via": "make",
+    "post_id": "6200184831225211761",
+    "url": "https://www.almosaitiron.com/2026/12/blog-post_643.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص",
+      "قصص الرعب والماورائيات والغموض"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@f4a5820ab06efb181e4b03f197dfaaf7283db870/output/dd6fed6e5193/thumbnail.jpg"
+    },
+    "commit": "f4a5820ab06efb181e4b03f197dfaaf7283db870",
+    "published_at_utc": "2026-12-08T18:42:52.016882+00:00"
   }
 }
