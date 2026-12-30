@@ -261,5 +261,21 @@
   },
   "image_note": "",
   "rights_note": "لا يعني ظهور الصورة في المقال أن إعادة نشرها مسموحة. تحقق من الترخيص أو الإذن قبل النشر.",
-  "verification_note": "أعيدت صياغة المقال اعتمادًا على النص المستخرج فقط؛ لم يتم التحقق من الوقائع بشكل مستقل. المراجعة الآلية في article_review قد تخطئ، فراجع النص قبل النشر."
+  "verification_note": "أعيدت صياغة المقال اعتمادًا على النص المستخرج فقط؛ لم يتم التحقق من الوقائع بشكل مستقل. المراجعة الآلية في article_review قد تخطئ، فراجع النص قبل النشر.",
+  "blogger": {
+    "via": "make",
+    "post_id": "895048764255348553",
+    "url": "https://www.almosaitiron.com/2026/12/blog-post_675.html",
+    "status": "LIVE",
+    "labels": [
+      "حول العالم"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@d0620adfd9724144b201f6ea27b011a1890284a9/output/fb8e8fd1c322/thumbnail.jpg",
+      "article_middle.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@d0620adfd9724144b201f6ea27b011a1890284a9/output/fb8e8fd1c322/article_middle.jpg"
+    },
+    "commit": "d0620adfd9724144b201f6ea27b011a1890284a9",
+    "published_at_utc": "2026-12-30T23:58:10.454504+00:00"
+  }
 }
