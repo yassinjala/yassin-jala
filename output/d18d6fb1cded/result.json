@@ -132,5 +132,21 @@
     ],
     "paragraphs": 34
   },
-  "image_note": ""
+  "image_note": "",
+  "blogger": {
+    "via": "make",
+    "post_id": "5489635626248288713",
+    "url": "https://www.almosaitiron.com/2026/12/blog-post_31.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص",
+      "قصص الذكاء والمكر والخدع"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@ed35f7d229773642f44ff98fd32f3af1b76caf85/output/d18d6fb1cded/thumbnail.jpg"
+    },
+    "commit": "ed35f7d229773642f44ff98fd32f3af1b76caf85",
+    "published_at_utc": "2026-12-31T08:03:37.535120+00:00"
+  }
 }
