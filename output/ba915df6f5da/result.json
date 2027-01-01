@@ -131,5 +131,21 @@
     ],
     "paragraphs": 28
   },
-  "image_note": ""
+  "image_note": "",
+  "blogger": {
+    "via": "make",
+    "post_id": "1851310608039644871",
+    "url": "https://www.almosaitiron.com/2027/01/blog-post.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص",
+      "قصص الرعب والماورائيات والغموض"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://raw.githubusercontent.com/yassinjala/yassin-jala/a4f15de81ce3c1e81eaded306acd8a8939391416/output/ba915df6f5da/thumbnail.jpg"
+    },
+    "commit": "a4f15de81ce3c1e81eaded306acd8a8939391416",
+    "published_at_utc": "2027-01-01T07:58:40.459035+00:00"
+  }
 }
