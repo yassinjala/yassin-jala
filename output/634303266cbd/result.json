@@ -131,5 +131,21 @@
     ],
     "paragraphs": 31
   },
-  "image_note": ""
+  "image_note": "",
+  "blogger": {
+    "via": "make",
+    "post_id": "7494288185850246066",
+    "url": "https://www.almosaitiron.com/2027/01/blog-post_177.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص",
+      "القصص الاجتماعية الواقعية والدراما"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@a0bc1cb665d6913ecdd783114437d85e325123cc/output/634303266cbd/thumbnail.jpg"
+    },
+    "commit": "a0bc1cb665d6913ecdd783114437d85e325123cc",
+    "published_at_utc": "2027-01-01T18:57:10.222158+00:00"
+  }
 }
