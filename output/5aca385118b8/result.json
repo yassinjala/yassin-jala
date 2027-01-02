@@ -132,5 +132,21 @@
     ],
     "paragraphs": 48
   },
-  "image_note": "الأساسية: خطأ Cloudflare HTTP 400: 3030: AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (70a29b19-1140-446c-814e-78073f37f3cf)"
+  "image_note": "الأساسية: خطأ Cloudflare HTTP 400: 3030: AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (70a29b19-1140-446c-814e-78073f37f3cf)",
+  "blogger": {
+    "via": "make",
+    "post_id": "8224563000896309611",
+    "url": "https://www.almosaitiron.com/2027/01/4.html",
+    "status": "LIVE",
+    "labels": [
+      "قصص",
+      "قصص الذكاء والمكر والخدع"
+    ],
+    "action": "insert",
+    "images": {
+      "thumbnail.jpg": "https://cdn.jsdelivr.net/gh/yassinjala/yassin-jala@23a1413c7668b29fab02ae0c1f9c3c79a00ebe65/output/5aca385118b8/thumbnail.jpg"
+    },
+    "commit": "23a1413c7668b29fab02ae0c1f9c3c79a00ebe65",
+    "published_at_utc": "2027-01-02T07:57:46.731961+00:00"
+  }
 }
